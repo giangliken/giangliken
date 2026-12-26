@@ -1,4 +1,9 @@
 <h1> Chào!, Chúc một ngày tốt lành. Tôi là <a href="https://www.facebook.com/giangliken">Trường Giang</a>👋 </h1> 
+<p align="center">
+  <a href="https://giangliken.github.io/giangliken/">
+    <img src="https://img.shields.io/badge/職務経歴書-View%20CV-243b70?style=for-the-badge" alt="View CV">
+  </a>
+</p>
 <h3>"🌏 Nếu nói đam mê là những trang giấy, thì bạn có nguyện cầm viết để vẽ lên trang giấy ấy không ? "</h3>
 <h2>ℹ️ Và đây là những thông tin cơ bản về tôi</h2>
 <br>
